@@ -1,0 +1,37 @@
+دليل النشر السريع على GitHub Pages
+
+أولاً: تجهيز الملف
+- يجب أن يكون اسم الصفحة الرئيسية: index.html
+- إذا كان ملفك اسمه index(18).html غيّر اسمه إلى index.html.
+- لا تغيّر اسم ملف .nojekyll.
+
+ثانياً: إنشاء المستودع
+1. ادخل إلى GitHub.
+2. اضغط New repository.
+3. اسم المستودع المقترح:
+   procurement-intelligence-dashboard
+4. اختر Public.
+5. اضغط Create repository.
+
+ثالثاً: رفع الملفات
+1. داخل المستودع اضغط Add file ثم Upload files.
+2. اسحب:
+   index.html
+   .nojekyll
+   README.md
+   LICENSE.txt
+3. اضغط Commit changes.
+
+رابعاً: تفعيل الرابط
+1. افتح Settings.
+2. من القائمة اختر Pages.
+3. Source: Deploy from a branch.
+4. Branch: main.
+5. Folder: /(root).
+6. اضغط Save.
+
+الرابط النهائي:
+https://اسم-المستخدم.github.io/procurement-intelligence-dashboard/
+
+ملاحظة أمنية:
+GitHub Pages موقع عام. احذف بيانات المركز الحساسة قبل النشر.
